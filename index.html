@@ -4,11 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Alessia Semeraro · Designer di gioielli contemporanei</title>
-  <link rel="icon" type="image/png" href="/images/favicon.ico">
-  <link rel="apple-touch-icon" href="/images/favicon.ico">
   <meta name="robots" content="index, follow" />
   <link rel="preload" as="image" href="images/hero.jpg" fetchpriority="high" />
-  <link rel="canonical" href="https://ilcielosopra.com/" />
+<link rel="canonical" href="https://ilcielosopra.com/" />
   <meta name="description" content="Gioielli contemporanei per chi cerca un gioiello che racconti chi è, con il Jewellery Reading leggiamo insieme il gioiello giusto da indossare ogni giorno." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -139,8 +137,13 @@
       transition: color 0.3s;
     }
     .hero-cta:hover { color: var(--brass); }
-    .quiz-invito { margin: 14px 0 0; font-size: 1rem; font-weight: 500; color: var(--ink); }
-    .quiz-invito .quiz-cta { margin-left: 6px; }
+    .quiz-box { margin: 18px 0 0; display: grid; grid-template-columns: auto auto 1fr; gap: 28px 56px; align-items: center; padding: 22px 32px; text-decoration: none; background: var(--brass-pale); border: 1px solid var(--brass); }
+    .quiz-box .qb-label { font-family: 'Jost', sans-serif; font-weight: 500; font-size: 0.8rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--brass); }
+    .quiz-box .qb-title { display: block; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 2rem; line-height: 1.1; color: var(--ink); }
+    .quiz-box .qb-text { display: block; font-size: 1rem; margin-top: 2px; color: var(--ink-mid); }
+    .quiz-box .qb-cta { justify-self: center; font-family: 'Jost', sans-serif; font-weight: 500; font-size: 1rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--brass); border-bottom: 1px solid var(--brass); padding-bottom: 4px; white-space: nowrap; transition: color 0.3s; }
+    .quiz-box:hover .qb-cta { color: var(--ink); }
+    @media (max-width: 600px) { .quiz-box { grid-template-columns: 1fr; gap: 6px; padding: 20px 22px; } .quiz-box .qb-cta { justify-self: start; margin-top: 8px; } }
     .hero-right { position: relative; overflow: hidden; }
     .hero-right img {
       width: 100%;
@@ -1008,7 +1011,7 @@
         <p>Un incontro individuale, online o in presenza, per scoprire il gioiello giusto per te: per un'occasione speciale, per segnare un momento di passaggio o per conoscerti meglio.</p>
       </div>
     </div>
-    <p class="quiz-invito fade-in">Per iniziare a scegliere in modo leggero: <a href="/che-gioiello-sei/" class="hero-cta quiz-cta">Fai il quiz: che gioiello sei?</a></p>
+    <a href="/che-gioiello-sei/" class="quiz-box light fade-in"><span class="qb-label">Quiz</span><span><span class="qb-title">Che gioiello sei?</span><span class="qb-text">Cinque domande per scoprire il gioiello che senti tuo.</span></span><span class="qb-cta">Fai il quiz</span></a>
     <div class="workshop-creativi fade-in">
       <div class="section-label">Per chi crea gioielli</div>
       <h3>Workshop per designer di gioielli: "Costruisci la tua collezione di gioielli"</h3>
