@@ -109,9 +109,9 @@
       { q: "Cosa bevi di solito?", a: ["Gin Tonic", "Spritz", "Coca Cola"] }
     ];
     var results = {
-      A: { n: "Eleganza senza tempo", t: "Eleganza <em>senza tempo.</em>", p: "Hai un senso raffinato e naturale per ciò che è armonioso e duraturo. Il tuo stile è classico, mai eccessivo, costruito su scelte ponderate e cura del dettaglio.", c: "Per te un gioiello non è un accessorio. È un segno di stile, discreto ma inconfondibile.", l: "Scopri la Ayen Collection" },
-      B: { n: "Creativa e singolare", t: "Creativa <em>e singolare.</em>", p: "Hai uno spirito libero e originale. Ami distinguerti, sperimentare, comunicare chi sei attraverso ciò che scegli. Non segui le regole, le reinventi.", c: "Per te un gioiello è pura espressione della personalità.", l: "Scopri la Jade Collection" },
-      C: { n: "Naturale e autentica", t: "Naturale <em>e autentica.</em>", p: "Ti guidano la semplicità e la verità delle cose. Ti senti a casa in ciò che è essenziale, spontaneo, non costruito. Il tuo stile è leggero ma profondo.", c: "Scegli gioielli che accompagnano la tua quotidianità, con discrezione e significato.", l: "Scopri la Lib Collection" }
+      A: { n: "Eleganza senza tempo", t: "Eleganza <em>senza tempo.</em>", p: "Hai un senso raffinato e naturale per ciò che è armonioso e duraturo. Il tuo stile è classico, mai eccessivo, costruito su scelte ponderate e cura del dettaglio.", c: "Per te un gioiello non è un accessorio. È un segno di stile, discreto ma inconfondibile.", l: "Scopri la Ayen Collection", u: "https://shop.ilcielosopra.com/collections/ayen-collection?utm_source=quiz&utm_medium=risultato" },
+      B: { n: "Creativa e singolare", t: "Creativa <em>e singolare.</em>", p: "Hai uno spirito libero e originale. Ami distinguerti, sperimentare, comunicare chi sei attraverso ciò che scegli. Non segui le regole, le reinventi.", c: "Per te un gioiello è pura espressione della personalità.", l: "Scopri la Jade Collection", u: "https://shop.ilcielosopra.com/collections/jade-collection?utm_source=quiz&utm_medium=risultato" },
+      C: { n: "Naturale e autentica", t: "Naturale <em>e autentica.</em>", p: "Ti guidano la semplicità e la verità delle cose. Ti senti a casa in ciò che è essenziale, spontaneo, non costruito. Il tuo stile è leggero ma profondo.", c: "Scegli gioielli che accompagnano la tua quotidianità, con discrezione e significato.", l: "Scopri la Lib Collection", u: "/#collezioni-gioielli" }
     };
     var letters = ["A", "B", "C"], step, answers;
     function start() {
@@ -152,6 +152,7 @@
       document.getElementById("rtext").textContent = r.p;
       document.getElementById("rclosing").textContent = r.c;
       document.getElementById("rlink").textContent = r.l;
+      document.getElementById("rlink").href = r.u;
       var msg = "Buongiorno Alessia, ho fatto il quiz \"Che gioiello sei?\" e il mio risultato è " + r.n + ". Vorrei informazioni sul Jewellery Reading.";
       document.getElementById("rwa").href = "https://wa.me/393513023448?text=" + encodeURIComponent(msg);
       document.getElementById("quiz").style.display = "none";
