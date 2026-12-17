@@ -44,7 +44,7 @@
     .opt:hover, .opt:focus-visible { border-color: var(--brass); outline: none; }
     .opt b { font-weight: 500; color: var(--brass); letter-spacing: 0.1em; }
     .result { display: none; }
-    .result h2 { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 2.4rem; line-height: 1.15; margin: 10px 0 18px; }
+    .result .rtitle { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 2.4rem; line-height: 1.15; margin: 10px 0 18px; }
     .result p { font-size: 1rem; color: var(--ink-mid); margin-bottom: 16px; }
     .result .closing { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.35rem; line-height: 1.4; color: var(--brass); }
     .cta { display: inline-block; font-weight: 500; font-size: 0.8rem; letter-spacing: 0.2em; text-transform: uppercase; text-decoration: none; color: var(--ink); border-bottom: 1px solid var(--brass); padding-bottom: 4px; margin: 4px 0 8px; }
@@ -79,13 +79,13 @@
     <section id="quiz" aria-live="polite">
       <div class="dots" id="dots"></div>
       <div class="qnum" id="qnum"></div>
-      <h2 class="qtext" id="qtext"></h2>
+      <p class="qtext" id="qtext" role="heading" aria-level="2"></p>
       <div id="opts"></div>
     </section>
 
     <section class="result" id="result" aria-live="polite">
       <div class="label">Il tuo gioiello</div>
-      <h2 id="rtitle"></h2>
+      <p class="rtitle" id="rtitle" role="heading" aria-level="2"></p>
       <p id="rtext"></p>
       <p class="closing" id="rclosing"></p>
       <a class="cta" id="rlink" href="/#collezioni-gioielli"></a>
